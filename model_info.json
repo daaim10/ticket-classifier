@@ -1,0 +1,20 @@
+{
+    "ticket_types": [
+        "Billing inquiry",
+        "Cancellation request",
+        "Product inquiry",
+        "Refund request",
+        "Technical issue"
+    ],
+    "priorities": [
+        "Critical",
+        "High",
+        "Low",
+        "Medium"
+    ],
+    "vocabulary_size": 3000,
+    "training_size": 6775,
+    "test_size": 1694,
+    "ticket_type_accuracy": 0.20484061393152303,
+    "priority_accuracy": 0.2585596221959858
+}
